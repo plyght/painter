@@ -1,0 +1,88 @@
+palette slate
+  50    oklch(0.984 0.003 247.86)
+  100   oklch(0.968 0.007 247.90)
+  200   oklch(0.929 0.013 255.51)
+  300   oklch(0.869 0.022 252.89)
+  400   oklch(0.704 0.040 256.79)
+  500   oklch(0.554 0.046 257.42)
+  600   oklch(0.446 0.043 257.28)
+  700   oklch(0.372 0.044 257.29)
+  800   oklch(0.279 0.041 260.03)
+  900   oklch(0.208 0.042 265.75)
+  950   oklch(0.129 0.042 264.70)
+
+palette blue
+  50    oklch(0.970 0.014 254.60)
+  100   oklch(0.932 0.032 255.59)
+  200   oklch(0.882 0.059 254.13)
+  300   oklch(0.809 0.105 251.81)
+  400   oklch(0.714 0.169 254.62)
+  500   oklch(0.623 0.214 259.13)
+  600   oklch(0.546 0.245 262.88)
+  700   oklch(0.488 0.243 264.38)
+  800   oklch(0.424 0.199 265.64)
+  900   oklch(0.379 0.146 265.52)
+  950   oklch(0.282 0.091 267.94)
+
+palette red
+  50    oklch(0.971 0.013 17.38)
+  500   oklch(0.637 0.237 25.33)
+  600   oklch(0.577 0.245 27.33)
+  900   oklch(0.258 0.092 26.04)
+
+tokens
+  font
+    sans   ui-sans-serif, system-ui, -apple-system, sans-serif
+    mono   ui-monospace, "Cascadia Code", "Fira Code", monospace
+  spacing
+    base  4px
+    xs    calc($spacing.base * 1)
+    sm    calc($spacing.base * 2)
+    md    calc($spacing.base * 4)
+    lg    calc($spacing.base * 6)
+    xl    calc($spacing.base * 8)
+    2xl   calc($spacing.base * 12)
+  radius
+    base  0.5rem
+    sm    0.25rem
+    md    0.75rem
+    lg    1rem
+    full  9999px
+  shadow
+    sm    0 1px 2px oklch(0 0 0 / 0.05)
+    md    0 4px 6px oklch(0 0 0 / 0.07)
+    lg    0 10px 15px oklch(0 0 0 / 0.1)
+  z
+    dropdown  50
+    sticky    100
+    overlay   200
+    modal     300
+    toast     400
+  duration
+    fast    100ms
+    normal  200ms
+    slow    400ms
+  easing
+    out     cubic-bezier(0.16, 1, 0.3, 1)
+    in-out  cubic-bezier(0.65, 0, 0.35, 1)
+  breakpoint
+    sm   640px
+    md   768px
+    lg   1024px
+    xl   1280px
+  type
+    xs   0.75rem
+    sm   0.875rem
+    base 1rem
+    lg   1.125rem
+    xl   1.25rem
+    2xl  1.5rem
+    3xl  1.875rem
+  leading
+    tight   1.25
+    normal  1.5
+    relaxed 1.75
+  tracking
+    tight  -0.025em
+    normal 0em
+    wide   0.025em

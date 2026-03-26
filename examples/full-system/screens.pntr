@@ -1,0 +1,58 @@
+layout stack
+  display flex
+  flex-direction column
+  gap $spacing.md
+
+layout row
+  display flex
+  flex-direction row
+  align-items center
+  gap $spacing.md
+  flex-wrap wrap
+
+layout center
+  display flex
+  align-items center
+  justify-content center
+
+screen dashboard
+  layout
+    display grid
+    grid-template-columns 260px 1fr
+    grid-template-rows auto 1fr
+    min-height 100vh
+  responsive md
+    grid-template-columns 1fr
+
+screen auth
+  layout
+    display flex
+    align-items center
+    justify-content center
+    min-height 100vh
+    padding $spacing.lg
+
+gradient brand-gradient
+  type linear
+  angle 135deg
+  stops
+    0%   @blue.500
+    50%  @blue.600
+    100% @blue.700
+
+gradient subtle-bg
+  type radial
+  stops
+    0%   @slate.100
+    100% @slate.50
+
+pattern scroll-reveal
+  trigger scroll
+  animation fade-in
+  threshold 0.15
+  stagger 80ms
+
+pattern hover-lift
+  trigger hover
+  animation scale-in
+  duration 150ms

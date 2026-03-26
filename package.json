@@ -1,0 +1,23 @@
+{
+  "name": "painter",
+  "version": "0.1.0",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "painter": "./cli.ts"
+  },
+  "scripts": {
+    "build": "bun build ./cli.ts --outdir ./dist --target bun",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "lint": "bunx oxlint .",
+    "painter": "bun run cli.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

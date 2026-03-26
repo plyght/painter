@@ -1,0 +1,168 @@
+motion fade-in
+  keyframes
+    from
+      opacity 0
+      transform translateY(8px)
+    to
+      opacity 1
+      transform translateY(0)
+  duration $duration.normal
+  easing $easing.out
+
+motion scale-in
+  keyframes
+    from
+      opacity 0
+      transform scale(0.95)
+    to
+      opacity 1
+      transform scale(1)
+  duration $duration.fast
+  easing $easing.out
+
+component button
+  base
+    display inline-flex
+    align-items center
+    justify-content center
+    gap $spacing.sm
+    border-radius $radius.md
+    font-weight 500
+    font-family $font.sans
+    transition all 150ms ease
+    cursor pointer
+    border none
+  variant intent
+    primary
+      background ~primary
+      color ~primary-fg
+    secondary
+      background ~secondary
+      color ~secondary-fg
+    ghost
+      background transparent
+      color ~fg
+    destructive
+      background ~destructive
+      color ~destructive-fg
+    outline
+      background transparent
+      color ~fg
+      border 1px solid ~border
+  variant size
+    sm
+      height 32px
+      padding-inline 12px
+      font-size $type.sm
+    md
+      height 40px
+      padding-inline 16px
+      font-size $type.base
+    lg
+      height 48px
+      padding-inline 24px
+      font-size $type.lg
+    icon
+      height 40px
+      width 40px
+      padding 0
+  defaults
+    intent primary
+    size md
+  compound intent:ghost + size:sm
+    padding-inline $spacing.sm
+  state hover
+    opacity 0.9
+  state focus
+    outline 2px solid ~ring
+    outline-offset 2px
+  state disabled
+    opacity 0.5
+    pointer-events none
+    cursor not-allowed
+  slot icon
+    width 1em
+    height 1em
+    flex-shrink 0
+  motion enter fade-in
+  a11y
+    role button
+    min-target 44px
+
+component input
+  base
+    display flex
+    width 100%
+    height 40px
+    padding-inline $spacing.md
+    border-radius $radius.md
+    border 1px solid ~input
+    background ~bg
+    color ~fg
+    font-family $font.sans
+    font-size $type.base
+    transition border-color 150ms ease
+  variant size
+    sm
+      height 32px
+      font-size $type.sm
+    md
+      height 40px
+    lg
+      height 48px
+      font-size $type.lg
+  defaults
+    size md
+  state focus
+    border-color ~ring
+    outline 2px solid ~ring
+    outline-offset -1px
+  state disabled
+    opacity 0.5
+    cursor not-allowed
+  a11y
+    role textbox
+
+component card
+  base
+    background ~card
+    color ~card-fg
+    border-radius $radius.lg
+    border 1px solid ~border
+    box-shadow $shadow.sm
+    overflow hidden
+  slot header
+    padding $spacing.lg
+    border-bottom 1px solid ~border
+  slot content
+    padding $spacing.lg
+  slot footer
+    padding $spacing.lg
+    border-top 1px solid ~border
+  motion enter scale-in
+
+component badge
+  base
+    display inline-flex
+    align-items center
+    border-radius $radius.full
+    font-size $type.xs
+    font-weight 500
+    padding-inline $spacing.sm
+    height 22px
+  variant intent
+    default
+      background ~secondary
+      color ~secondary-fg
+    primary
+      background ~primary
+      color ~primary-fg
+    destructive
+      background ~destructive
+      color ~destructive-fg
+    outline
+      background transparent
+      color ~fg
+      border 1px solid ~border
+  defaults
+    intent default

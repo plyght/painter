@@ -1,0 +1,72 @@
+palette zinc
+  50    oklch(0.985 0.002 247.84)
+  100   oklch(0.967 0.001 286.38)
+  200   oklch(0.920 0.004 286.32)
+  300   oklch(0.871 0.006 286.29)
+  400   oklch(0.705 0.015 286.07)
+  500   oklch(0.552 0.016 285.94)
+  600   oklch(0.442 0.017 285.79)
+  700   oklch(0.374 0.016 285.23)
+  800   oklch(0.274 0.006 286.03)
+  900   oklch(0.210 0.006 285.88)
+  950   oklch(0.141 0.005 285.82)
+
+palette blue
+  50    oklch(0.970 0.014 254.60)
+  500   oklch(0.623 0.214 259.13)
+  600   oklch(0.546 0.245 262.88)
+  900   oklch(0.282 0.091 267.94)
+  950   oklch(0.208 0.042 265.75)
+
+palette red
+  50    oklch(0.971 0.013 17.38)
+  500   oklch(0.637 0.237 25.33)
+  900   oklch(0.258 0.092 26.04)
+
+tokens
+  radius
+    base  0.625rem
+  spacing
+    base  4px
+
+theme light
+  bg            @zinc.50
+  fg            @zinc.950
+  card          @zinc.50
+  card-fg       @zinc.950
+  popover       @zinc.50
+  popover-fg    @zinc.950
+  primary       @zinc.900
+  primary-fg    @zinc.50
+  secondary     @zinc.100
+  secondary-fg  @zinc.900
+  muted         @zinc.100
+  muted-fg      @zinc.500
+  accent        @zinc.100
+  accent-fg     @zinc.900
+  destructive   @red.500
+  destructive-fg @zinc.50
+  border        @zinc.200
+  input         @zinc.200
+  ring          @zinc.950
+
+theme dark from light
+  bg            @zinc.950
+  fg            @zinc.50
+  card          @zinc.950
+  card-fg       @zinc.50
+  popover       @zinc.950
+  popover-fg    @zinc.50
+  primary       @zinc.50
+  primary-fg    @zinc.900
+  secondary     @zinc.800
+  secondary-fg  @zinc.50
+  muted         @zinc.800
+  muted-fg      @zinc.400
+  accent        @zinc.800
+  accent-fg     @zinc.50
+  destructive   @red.900
+  destructive-fg @zinc.50
+  border        @zinc.800
+  input         @zinc.800
+  ring          @zinc.300

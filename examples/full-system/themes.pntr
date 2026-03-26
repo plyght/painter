@@ -1,0 +1,41 @@
+theme light
+  bg          @slate.50
+  fg          @slate.950
+  muted       @slate.100
+  muted-fg    @slate.500
+  primary     @blue.600
+  primary-fg  @blue.50
+  secondary   @slate.200
+  secondary-fg @slate.900
+  accent      @blue.100
+  accent-fg   @blue.900
+  destructive @red.600
+  destructive-fg @red.50
+  border      @slate.200
+  input       @slate.300
+  ring        @blue.500
+  card        @slate.50
+  card-fg     @slate.950
+  popover     @slate.50
+  popover-fg  @slate.950
+
+theme dark from light
+  bg          @slate.950
+  fg          @slate.50
+  muted       @slate.800
+  muted-fg    @slate.400
+  primary     @blue.500
+  primary-fg  @blue.950
+  secondary   @slate.700
+  secondary-fg @slate.50
+  accent      @blue.900
+  accent-fg   @blue.100
+  destructive @red.500
+  destructive-fg @red.50
+  border      @slate.700
+  input       @slate.600
+  ring        @blue.400
+  card        @slate.900
+  card-fg     @slate.50
+  popover     @slate.900
+  popover-fg  @slate.50
